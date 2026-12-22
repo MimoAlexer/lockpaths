@@ -1,0 +1,37 @@
+# Synthetic graph with a return edge to the root and an internal cycle.
+version = 4
+
+[[package]]
+name = "studio"
+version = "1.0.0"
+dependencies = ["editor", "viewer"]
+
+[[package]]
+name = "editor"
+version = "1.0.0"
+source = "registry+https://index.invalid/paint"
+dependencies = ["render"]
+
+[[package]]
+name = "render"
+version = "1.0.0"
+source = "registry+https://index.invalid/paint"
+dependencies = ["brush"]
+
+[[package]]
+name = "brush"
+version = "1.0.0"
+source = "registry+https://index.invalid/paint"
+dependencies = ["render", "asset"]
+
+[[package]]
+name = "viewer"
+version = "1.0.0"
+source = "registry+https://index.invalid/paint"
+dependencies = ["asset"]
+
+[[package]]
+name = "asset"
+version = "1.0.0"
+source = "registry+https://index.invalid/paint"
+dependencies = ["studio"]

@@ -1,0 +1,37 @@
+# Synthetic workspace. Both tools depend on a shared wire format.
+version = 4
+
+[[package]]
+name = "collector"
+version = "0.1.0"
+dependencies = ["packet", "wire 2.0.0"]
+
+[[package]]
+name = "viewer"
+version = "0.1.0"
+dependencies = ["adapter", "packet"]
+
+[[package]]
+name = "adapter"
+version = "0.3.0"
+dependencies = ["wire 1.0.0"]
+
+[[package]]
+name = "packet"
+version = "0.2.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["wire 1.0.0"]
+
+[[package]]
+name = "wire"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "wire"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "other"
+version = "0.1.0"

@@ -1,0 +1,37 @@
+# Two link-disjoint returns through one gate, plus a self-loop.
+version = 4
+
+[[package]]
+name = "studio"
+version = "1.0.0"
+dependencies = ["editor"]
+
+[[package]]
+name = "editor"
+version = "1.0.0"
+dependencies = ["capture", "preview", "editor"]
+
+[[package]]
+name = "capture"
+version = "1.0.0"
+dependencies = ["gate"]
+
+[[package]]
+name = "preview"
+version = "1.0.0"
+dependencies = ["gate"]
+
+[[package]]
+name = "gate"
+version = "1.0.0"
+dependencies = ["left", "right"]
+
+[[package]]
+name = "left"
+version = "1.0.0"
+dependencies = ["editor", "right"]
+
+[[package]]
+name = "right"
+version = "1.0.0"
+dependencies = ["editor", "left"]

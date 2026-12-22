@@ -1,0 +1,41 @@
+# A merge, a new self-loop and an unchanged link that stops being cyclic.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["a", "b"]
+
+[[package]]
+name = "a"
+version = "1.0.0"
+dependencies = ["c"]
+
+[[package]]
+name = "b"
+version = "1.0.0"
+dependencies = ["c", "sink"]
+
+[[package]]
+name = "c"
+version = "1.0.0"
+dependencies = ["a", "sink"]
+
+[[package]]
+name = "sink"
+version = "1.0.0"
+dependencies = ["b", "sink"]
+
+[[package]]
+name = "lab"
+version = "1.0.0"
+dependencies = ["test"]
+
+[[package]]
+name = "test"
+version = "1.0.0"
+
+[[package]]
+name = "lonely"
+version = "1.0.0"
+dependencies = ["lonely"]

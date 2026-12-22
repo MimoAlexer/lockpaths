@@ -1,0 +1,49 @@
+# Several dependencies change first hops even though the total stays the same.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = [
+  "active", "backup",
+  "twin 1.0.0 (registry+https://main.invalid/index)",
+  "twin 1.0.0 (registry+https://mirror.invalid/index)",
+]
+
+[[package]]
+name = "active"
+version = "2.0.0"
+dependencies = ["carried"]
+
+[[package]]
+name = "backup"
+version = "1.0.0"
+dependencies = ["move", "share"]
+
+[[package]]
+name = "twin"
+version = "1.0.0"
+source = "registry+https://main.invalid/index"
+dependencies = []
+
+[[package]]
+name = "twin"
+version = "1.0.0"
+source = "registry+https://mirror.invalid/index"
+dependencies = ["flux"]
+
+[[package]]
+name = "carried"
+version = "1.0.0"
+
+[[package]]
+name = "move"
+version = "1.0.0"
+
+[[package]]
+name = "share"
+version = "1.0.0"
+
+[[package]]
+name = "flux"
+version = "1.0.0"

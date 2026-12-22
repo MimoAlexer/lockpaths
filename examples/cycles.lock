@@ -1,0 +1,41 @@
+# Artificial graph exercising cross-branch cycles, a self-loop and isolated nodes.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["a", "b"]
+
+[[package]]
+name = "a"
+version = "1.0.0"
+dependencies = ["c"]
+
+[[package]]
+name = "b"
+version = "1.0.0"
+dependencies = ["c"]
+
+[[package]]
+name = "c"
+version = "1.0.0"
+dependencies = ["a", "b", "sink"]
+
+[[package]]
+name = "sink"
+version = "1.0.0"
+dependencies = ["sink"]
+
+[[package]]
+name = "lab"
+version = "1.0.0"
+dependencies = ["test"]
+
+[[package]]
+name = "test"
+version = "1.0.0"
+dependencies = ["lab"]
+
+[[package]]
+name = "lonely"
+version = "1.0.0"

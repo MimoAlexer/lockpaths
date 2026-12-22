@@ -1,0 +1,22 @@
+# Synthetic v1 snapshot with checksums recorded in metadata.
+[root]
+name = "desk"
+version = "0.9.0"
+dependencies = [
+  "filter 2.3.0 (registry+https://index.invalid/tools)",
+  "theme 1.0.0 (git+https://source.invalid/theme?branch=stable)",
+]
+
+[[package]]
+name = "filter"
+version = "2.3.0"
+source = "registry+https://index.invalid/tools"
+
+[[package]]
+name = "theme"
+version = "1.0.0"
+source = "git+https://source.invalid/theme?branch=stable#abcdef"
+
+[metadata]
+"checksum filter 2.3.0 (registry+https://index.invalid/tools)" = "synthetic-value-42"
+"checksum theme 1.0.0 (git+https://source.invalid/theme?branch=stable)" = "<none>"

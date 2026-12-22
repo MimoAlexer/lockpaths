@@ -1,0 +1,52 @@
+# Two pinned Git sources, a local/registry pair and a sparse index.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = [
+    "helper", "model 1.0.0",
+    "model 1.0.0 (registry+https://packages.invalid/main)",
+    "service 1.2.3 (git+https://code.invalid/demo?branch=main#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)",
+]
+
+[[package]]
+name = "helper"
+version = "1.0.0"
+dependencies = [
+    "service 1.2.3 (git+https://code.invalid/demo?branch=main#bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb)",
+    "store",
+]
+
+[[package]]
+name = "model"
+version = "1.0.0"
+dependencies = ["model 1.0.0 (registry+https://packages.invalid/main)"]
+
+[[package]]
+name = "model"
+version = "1.0.0"
+source = "registry+https://packages.invalid/main"
+dependencies = ["store"]
+
+[[package]]
+name = "store"
+version = "0.9.0"
+source = "sparse+https://packages.invalid/alternate/"
+
+[[package]]
+name = "service"
+version = "1.2.3"
+source = "git+https://code.invalid/demo?branch=main#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+dependencies = ["model 1.0.0 (registry+https://packages.invalid/main)"]
+
+[[package]]
+name = "service"
+version = "1.2.3"
+source = "git+https://code.invalid/demo?branch=main#bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+dependencies = ["helper"]
+
+[[package]]
+name = "unrelated"
+version = "0.1.0"
+source = "registry+https://packages.invalid/secondary"

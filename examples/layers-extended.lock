@@ -1,0 +1,41 @@
+# One new prerequisite. All previous links remain intact.
+version = 4
+
+[[package]]
+name = "album"
+version = "1.0.0"
+dependencies = ["bytes", "capture", "export", "theme"]
+
+[[package]]
+name = "bytes"
+version = "1.0.0"
+
+[[package]]
+name = "capture"
+version = "1.0.0"
+dependencies = ["buffer", "lexer", "parser"]
+
+[[package]]
+name = "buffer"
+version = "1.0.0"
+dependencies = ["parser"]
+
+[[package]]
+name = "export"
+version = "1.0.0"
+dependencies = ["parser"]
+
+[[package]]
+name = "lexer"
+version = "1.0.0"
+dependencies = ["bytes", "parser"]
+
+[[package]]
+name = "parser"
+version = "1.0.0"
+dependencies = ["bytes", "lexer"]
+
+[[package]]
+name = "theme"
+version = "1.0.0"
+dependencies = ["theme"]

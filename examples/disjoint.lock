@@ -1,0 +1,48 @@
+# Two branches use separate links but share the parser package.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["capture", "preview", "standalone", "sink"]
+
+[[package]]
+name = "capture"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"
+dependencies = ["parser"]
+
+[[package]]
+name = "preview"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"
+dependencies = ["parser"]
+
+[[package]]
+name = "parser"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"
+dependencies = ["fast", "slow"]
+
+[[package]]
+name = "fast"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"
+dependencies = ["sink"]
+
+[[package]]
+name = "slow"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"
+dependencies = ["sink"]
+
+[[package]]
+name = "standalone"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"
+dependencies = ["sink"]
+
+[[package]]
+name = "sink"
+version = "1.0.0"
+source = "registry+https://example.invalid/render"

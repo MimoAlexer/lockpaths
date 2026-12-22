@@ -1,0 +1,41 @@
+# Two adapters change source assignments. The renderer updates independently.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["input 1.0.0", "input 2.0.0", "renderer"]
+
+[[package]]
+name = "input"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["wire 1.0.0 (registry+https://main.invalid/index)"]
+
+[[package]]
+name = "input"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["wire 1.0.0 (registry+https://mirror.invalid/index)"]
+
+[[package]]
+name = "wire"
+version = "1.0.0"
+source = "registry+https://main.invalid/index"
+
+[[package]]
+name = "wire"
+version = "1.0.0"
+source = "registry+https://mirror.invalid/index"
+
+[[package]]
+name = "renderer"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["output"]
+
+[[package]]
+name = "output"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+checksum = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

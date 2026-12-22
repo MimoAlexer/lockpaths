@@ -1,0 +1,37 @@
+# Album changes version and export now needs the theme. The parser cycle stays.
+version = 4
+
+[[package]]
+name = "album"
+version = "1.1.0"
+dependencies = ["bytes", "capture", "export", "theme"]
+
+[[package]]
+name = "bytes"
+version = "1.0.0"
+
+[[package]]
+name = "capture"
+version = "1.0.0"
+dependencies = ["lexer", "parser"]
+
+[[package]]
+name = "export"
+version = "1.0.0"
+dependencies = ["theme"]
+
+[[package]]
+name = "lexer"
+version = "1.0.0"
+dependencies = ["bytes", "parser"]
+
+[[package]]
+name = "parser"
+version = "1.0.0"
+dependencies = ["bytes", "lexer"]
+
+[[package]]
+name = "theme"
+version = "1.0.0"
+dependencies = ["bytes"]
+

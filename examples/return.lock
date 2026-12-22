@@ -1,0 +1,41 @@
+# Synthetic dependency cycles. Every return passes through dispatch.
+version = 4
+
+[[package]]
+name = "studio"
+version = "1.0.0"
+dependencies = ["editor", "metrics"]
+
+[[package]]
+name = "editor"
+version = "1.0.0"
+dependencies = ["capture", "preview", "filter", "metrics"]
+
+[[package]]
+name = "capture"
+version = "1.0.0"
+dependencies = ["dispatch", "filter"]
+
+[[package]]
+name = "preview"
+version = "1.0.0"
+dependencies = ["dispatch"]
+
+[[package]]
+name = "filter"
+version = "1.0.0"
+dependencies = ["render"]
+
+[[package]]
+name = "render"
+version = "1.0.0"
+dependencies = ["dispatch", "filter"]
+
+[[package]]
+name = "dispatch"
+version = "1.0.0"
+dependencies = ["editor"]
+
+[[package]]
+name = "metrics"
+version = "1.0.0"

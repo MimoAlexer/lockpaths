@@ -1,0 +1,56 @@
+# Synthetic routes with equal counts and a changed prefix.
+version = 4
+
+[[package]]
+name = "studio"
+version = "2.0.0"
+dependencies = ["camera", "editor", "export", "preview"]
+
+[[package]]
+name = "camera"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+dependencies = ["filter", "font", "overlay", "preview", "metrics"]
+
+[[package]]
+name = "editor"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+dependencies = ["overlay"]
+
+[[package]]
+name = "export"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+dependencies = ["filter"]
+
+[[package]]
+name = "filter"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+dependencies = ["pixels"]
+
+[[package]]
+name = "font"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+
+[[package]]
+name = "overlay"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+
+[[package]]
+name = "pixels"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+
+[[package]]
+name = "metrics"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"
+
+[[package]]
+name = "preview"
+version = "1.0.0"
+source = "registry+https://index.invalid/studio"

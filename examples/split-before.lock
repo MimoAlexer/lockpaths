@@ -1,0 +1,37 @@
+# Two tools share a lockfile. The app's view currently uses codec 1.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["view"]
+
+[[package]]
+name = "exporter"
+version = "1.0.0"
+dependencies = ["codec 2.0.0"]
+
+[[package]]
+name = "view"
+version = "1.0.0"
+dependencies = ["codec 1.0.0", "spell", "old-map"]
+
+[[package]]
+name = "codec"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "codec"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "spell"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "old-map"
+version = "0.2.0"
+source = "registry+https://packages.invalid/index"

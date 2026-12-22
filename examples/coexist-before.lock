@@ -1,0 +1,60 @@
+# Synthetic build. A dependency cycle must not cross back through studio.
+version = 4
+
+[[package]]
+name = "studio"
+version = "1.0.0"
+dependencies = [
+    "editor",
+    "viewer",
+    "tool 1.0.0 (registry+https://a.invalid/index)",
+    "tool 1.0.0 (registry+https://b.invalid/index)",
+]
+
+[[package]]
+name = "editor"
+version = "1.0.0"
+dependencies = ["codec 2.0.0"]
+
+[[package]]
+name = "viewer"
+version = "1.0.0"
+dependencies = ["codec 1.0.0", "shim"]
+
+[[package]]
+name = "shim"
+version = "1.0.0"
+dependencies = ["viewer", "studio"]
+
+[[package]]
+name = "tool"
+version = "1.0.0"
+source = "registry+https://a.invalid/index"
+dependencies = ["font 1.0.0", "font 1.0.0 (registry+https://a.invalid/index)", "font 2.0.0"]
+
+[[package]]
+name = "tool"
+version = "1.0.0"
+source = "registry+https://b.invalid/index"
+dependencies = ["font 1.0.0"]
+
+[[package]]
+name = "codec"
+version = "1.0.0"
+
+[[package]]
+name = "codec"
+version = "2.0.0"
+
+[[package]]
+name = "font"
+version = "1.0.0"
+
+[[package]]
+name = "font"
+version = "1.0.0"
+source = "registry+https://a.invalid/index"
+
+[[package]]
+name = "font"
+version = "2.0.0"

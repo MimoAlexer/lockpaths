@@ -1,0 +1,41 @@
+# Two independent cycles, a shared dependency, a return and a self-link.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["app", "canvas", "draw", "engine", "image", "ink", "shared"]
+
+[[package]]
+name = "canvas"
+version = "1.0.0"
+dependencies = ["draw"]
+
+[[package]]
+name = "draw"
+version = "1.0.0"
+dependencies = ["canvas", "shared"]
+
+[[package]]
+name = "engine"
+version = "1.0.0"
+dependencies = ["shared"]
+
+[[package]]
+name = "image"
+version = "1.0.0"
+dependencies = ["ink"]
+
+[[package]]
+name = "ink"
+version = "1.0.0"
+dependencies = ["image", "shared"]
+
+[[package]]
+name = "shared"
+version = "1.0.0"
+dependencies = ["app", "tile"]
+
+[[package]]
+name = "tile"
+version = "1.0.0"

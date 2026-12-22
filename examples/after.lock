@@ -1,0 +1,38 @@
+# In the new snapshot app also uses bits directly. All routes use codec 2.
+version = 4
+
+[[package]]
+name = "app"
+version = "0.4.0"
+dependencies = ["bits", "capture", "export", "preview"]
+
+[[package]]
+name = "capture"
+version = "0.8.0"
+dependencies = ["codec"]
+
+[[package]]
+name = "export"
+version = "0.6.0"
+dependencies = ["codec", "stamp"]
+
+[[package]]
+name = "preview"
+version = "0.2.0"
+dependencies = ["codec"]
+
+[[package]]
+name = "codec"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["bits"]
+
+[[package]]
+name = "bits"
+version = "0.1.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "stamp"
+version = "0.3.0"
+source = "git+https://code.invalid/stamp?branch=demo#2222222222222222222222222222222222222222"

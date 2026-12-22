@@ -1,0 +1,226 @@
+<svg width="1148pt" height="336pt"
+ viewBox="0.00 0.00 1147.68 335.86" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 320.02)">
+<title>lockpaths</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-320.02 1131.84,-320.02 1131.84,15.84 -15.84,15.84"/>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M84.02,-106.38C97.68,-101.84 113.06,-96.73 127.38,-91.98"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="128.28,-94.33 134.32,-89.67 126.69,-89.55 128.28,-94.33"/>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n4</title>
+<g id="a_edge2"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M71.41,-139.08C92.54,-153.27 121.5,-172.72 143.98,-187.81"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="142.75,-190.03 150.13,-191.95 145.56,-185.84 142.75,-190.03"/>
+</a>
+</g>
+</g>
+<!-- n0&#45;&gt;n5 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n5</title>
+<path fill="none" stroke="#c1432a" stroke-width="2" stroke-dasharray="5,2" d="M84.06,-127.39C110.86,-131.58 146.64,-136 178.5,-136 178.5,-136 178.5,-136 587.5,-136 689.48,-136 807.93,-146.94 876.45,-154.34"/>
+<polygon fill="#c1432a" stroke="#c1432a" stroke-width="2" points="876.3,-156.86 883.73,-155.14 876.85,-151.85 876.3,-156.86"/>
+<text text-anchor="middle" x="334.5" y="-139" font-family="DejaVu Sans" font-size="10.00" fill="#aa3a26">cut</text>
+</g>
+<!-- n0&#45;&gt;n6 -->
+<g id="edge4" class="edge">
+<title>n0&#45;&gt;n6</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M59.37,-100.75C75.61,-83.08 102.18,-57.76 131,-45 173.96,-25.98 226.72,-19.69 267.61,-18.04"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="267.73,-20.56 274.84,-17.79 267.56,-15.52 267.73,-20.56"/>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n1&#45;&gt;n5</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M515.11,-76.01C590.79,-74.35 741.35,-77.08 861,-117 875.39,-121.8 889.94,-129.87 902.19,-137.79"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="900.99,-140.01 908.38,-141.9 903.78,-135.82 900.99,-140.01"/>
+</g>
+<!-- n2&#45;&gt;n1 -->
+<g id="edge6" class="edge">
+<title>n2&#45;&gt;n1</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M224.64,-75.47C274.43,-75.99 355.48,-76.85 409.51,-77.41"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="409.72,-79.94 416.95,-77.49 409.78,-74.9 409.72,-79.94"/>
+</g>
+<!-- n2&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n2&#45;&gt;n6</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M224.75,-58.8C240.28,-53.12 257.97,-46.65 274.5,-40.59"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="275.61,-42.87 281.51,-38.03 273.88,-38.14 275.61,-42.87"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge8" class="edge">
+<title>n4&#45;&gt;n5</title>
+<g id="a_edge8"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M228.17,-207.83C360.62,-199.04 732.68,-174.33 876.11,-164.81"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="876.57,-167.31 883.59,-164.31 876.24,-162.28 876.57,-167.31"/>
+</a>
+</g>
+</g>
+<!-- n4&#45;&gt;n7 -->
+<g id="edge9" class="edge">
+<title>n4&#45;&gt;n7</title>
+<g id="a_edge9"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M201.95,-230.22C220,-245.05 247.25,-264.43 275,-273 399.43,-311.44 550.58,-306.6 650.39,-296.82"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="650.88,-299.3 657.79,-296.07 650.37,-294.29 650.88,-299.3"/>
+</a>
+</g>
+</g>
+<!-- n4&#45;&gt;n8 -->
+<g id="edge10" class="edge">
+<title>n4&#45;&gt;n8</title>
+<g id="a_edge10"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M228.07,-220.64C244.05,-223.88 262,-227.51 278.49,-230.85"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="278.4,-233.41 285.96,-232.37 279.4,-228.47 278.4,-233.41"/>
+</a>
+</g>
+</g>
+<!-- n5&#45;&gt;n3 -->
+<g id="edge11" class="edge">
+<title>n5&#45;&gt;n3</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M985.14,-161C997.87,-161 1011.55,-161 1024.24,-161"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="1024.38,-163.52 1031.58,-161 1024.38,-158.48 1024.38,-163.52"/>
+</g>
+<!-- n6&#45;&gt;n3 -->
+<g id="edge12" class="edge">
+<title>n6&#45;&gt;n3</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M394.38,-19.73C492.57,-22.14 695.33,-32.25 861,-74 921.42,-89.23 987.26,-118.39 1029.28,-138.73"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="1028.23,-141.03 1035.81,-141.92 1030.44,-136.5 1028.23,-141.03"/>
+</g>
+<!-- n7&#45;&gt;n3 -->
+<g id="edge13" class="edge">
+<title>n7&#45;&gt;n3</title>
+<g id="a_edge13"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M809.67,-262.96C868.47,-240.19 966.25,-202.33 1024.68,-179.71"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="1025.8,-181.98 1031.6,-177.03 1023.98,-177.28 1025.8,-181.98"/>
+</a>
+</g>
+</g>
+<!-- n8&#45;&gt;n9 -->
+<g id="edge14" class="edge">
+<title>n8&#45;&gt;n9</title>
+<g id="a_edge14"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M383.11,-234.75C425.12,-232.54 486.34,-232.42 530.44,-234.39"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="530.33,-236.91 537.64,-234.74 530.57,-231.88 530.33,-236.91"/>
+</a>
+</g>
+</g>
+<!-- n9&#45;&gt;n5 -->
+<g id="edge15" class="edge">
+<title>n9&#45;&gt;n5</title>
+<g id="a_edge15"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M635.33,-241.41C691.04,-239.39 785.11,-231.84 861,-205 875.18,-199.98 889.6,-191.96 901.79,-184.13"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="903.33,-186.14 907.96,-180.07 900.56,-181.93 903.33,-186.14"/>
+</a>
+</g>
+</g>
+<!-- n9&#45;&gt;n8 -->
+<g id="edge16" class="edge">
+<title>n9&#45;&gt;n8</title>
+<g id="a_edge16"><a xlink:title="disconnected">
+<path fill="none" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="1,5" d="M537.64,-249.26C495.65,-251.46 434.58,-251.57 390.57,-249.61"/>
+<polygon fill="#8594a6" stroke="#8594a6" stroke-width="1.25" points="390.43,-247.08 383.11,-249.25 390.18,-252.11 390.43,-247.08"/>
+</a>
+</g>
+</g>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<g id="a_node1"><a xlink:title="app@1.0.0::local">
+<path fill="#173753" stroke="#173753" stroke-width="1.25" d="M72,-139C72,-139 12,-139 12,-139 6,-139 0,-133 0,-127 0,-127 0,-113 0,-113 0,-107 6,-101 12,-101 12,-101 72,-101 72,-101 78,-101 84,-107 84,-113 84,-113 84,-127 84,-127 84,-133 78,-139 72,-139"/>
+<text text-anchor="middle" x="42" y="-123.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">app@1.0.0</text>
+<text text-anchor="middle" x="42" y="-111.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">root</text>
+</a>
+</g>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<g id="a_node2"><a xlink:title="bridge@1.0.0::local">
+<path fill="#ffffff" stroke="#94a3b8" stroke-width="1.25" d="M503,-96C503,-96 429,-96 429,-96 423,-96 417,-90 417,-84 417,-84 417,-72 417,-72 417,-66 423,-60 429,-60 429,-60 503,-60 503,-60 509,-60 515,-66 515,-72 515,-72 515,-84 515,-84 515,-90 509,-96 503,-96"/>
+<text text-anchor="middle" x="466" y="-75.2" font-family="DejaVu Sans" font-size="11.00" fill="#203248">bridge@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<g id="a_node3"><a xlink:title="keep@1.0.0::local">
+<path fill="#ffffff" stroke="#94a3b8" stroke-width="1.25" d="M212.5,-93C212.5,-93 146.5,-93 146.5,-93 140.5,-93 134.5,-87 134.5,-81 134.5,-81 134.5,-69 134.5,-69 134.5,-63 140.5,-57 146.5,-57 146.5,-57 212.5,-57 212.5,-57 218.5,-57 224.5,-63 224.5,-69 224.5,-69 224.5,-81 224.5,-81 224.5,-87 218.5,-93 212.5,-93"/>
+<text text-anchor="middle" x="179.5" y="-72.2" font-family="DejaVu Sans" font-size="11.00" fill="#203248">keep@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<g id="a_node4"><a xlink:title="leaf@1.0.0::registry+https://packages.invalid/index">
+<path fill="#d6f4ea" stroke="#21765b" stroke-width="1.25" d="M1104,-180C1104,-180 1044,-180 1044,-180 1038,-180 1032,-174 1032,-168 1032,-168 1032,-154 1032,-154 1032,-148 1038,-142 1044,-142 1044,-142 1104,-142 1104,-142 1110,-142 1116,-148 1116,-154 1116,-154 1116,-168 1116,-168 1116,-174 1110,-180 1104,-180"/>
+<text text-anchor="middle" x="1074" y="-164.2" font-family="DejaVu Sans" font-size="11.00" fill="#134d40">leaf@1.0.0</text>
+<text text-anchor="middle" x="1074" y="-152.2" font-family="DejaVu Sans" font-size="11.00" fill="#134d40">retained</text>
+</a>
+</g>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<g id="a_node5"><a xlink:title="plugin@1.0.0::local">
+<path fill="#fee3da" stroke="#c1432a" stroke-width="1.8" stroke-dasharray="5,2" d="M216,-230C216,-230 143,-230 143,-230 137,-230 131,-224 131,-218 131,-218 131,-204 131,-204 131,-198 137,-192 143,-192 143,-192 216,-192 216,-192 222,-192 228,-198 228,-204 228,-204 228,-218 228,-218 228,-224 222,-230 216,-230"/>
+<text text-anchor="middle" x="179.5" y="-214.2" font-family="DejaVu Sans" font-size="11.00" fill="#932b18">plugin@1.0.0</text>
+<text text-anchor="middle" x="179.5" y="-202.2" font-family="DejaVu Sans" font-size="11.00" fill="#932b18">excluded</text>
+</a>
+</g>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<g id="a_node6"><a xlink:title="shared@1.0.0::local">
+<path fill="#d6f4ea" stroke="#21765b" stroke-width="1.25" d="M973,-180C973,-180 896,-180 896,-180 890,-180 884,-174 884,-168 884,-168 884,-154 884,-154 884,-148 890,-142 896,-142 896,-142 973,-142 973,-142 979,-142 985,-148 985,-154 985,-154 985,-168 985,-168 985,-174 979,-180 973,-180"/>
+<text text-anchor="middle" x="934.5" y="-164.2" font-family="DejaVu Sans" font-size="11.00" fill="#134d40">shared@1.0.0</text>
+<text text-anchor="middle" x="934.5" y="-152.2" font-family="DejaVu Sans" font-size="11.00" fill="#134d40">retained</text>
+</a>
+</g>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<g id="a_node7"><a xlink:title="util@1.0.0::registry+https://packages.invalid/index">
+<path fill="#fff5d8" stroke="#b68117" stroke-width="1.25" d="M382,-38C382,-38 287,-38 287,-38 281,-38 275,-32 275,-26 275,-26 275,-12 275,-12 275,-6 281,0 287,0 287,0 382,0 382,0 388,0 394,-6 394,-12 394,-12 394,-26 394,-26 394,-32 388,-38 382,-38"/>
+<text text-anchor="middle" x="334.5" y="-22.2" font-family="DejaVu Sans" font-size="11.00" fill="#734702">util@1.0.0</text>
+<text text-anchor="middle" x="334.5" y="-10.2" font-family="DejaVu Sans" font-size="11.00" fill="#734702">multiple versions</text>
+</a>
+</g>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<g id="a_node8"><a xlink:title="util@2.0.0::registry+https://packages.invalid/index">
+<path fill="#f1f4f7" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="5,2" d="M849,-301C849,-301 670,-301 670,-301 664,-301 658,-295 658,-289 658,-289 658,-275 658,-275 658,-269 664,-263 670,-263 670,-263 849,-263 849,-263 855,-263 861,-269 861,-275 861,-275 861,-289 861,-289 861,-295 855,-301 849,-301"/>
+<text text-anchor="middle" x="759.5" y="-285.2" font-family="DejaVu Sans" font-size="11.00" fill="#516074">util@2.0.0</text>
+<text text-anchor="middle" x="759.5" y="-273.2" font-family="DejaVu Sans" font-size="11.00" fill="#516074">multiple versions / disconnected</text>
+</a>
+</g>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<g id="a_node9"><a xlink:title="x@1.0.0::local">
+<path fill="#f1f4f7" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="5,2" d="M371,-261C371,-261 298,-261 298,-261 292,-261 286,-255 286,-249 286,-249 286,-235 286,-235 286,-229 292,-223 298,-223 298,-223 371,-223 371,-223 377,-223 383,-229 383,-235 383,-235 383,-249 383,-249 383,-255 377,-261 371,-261"/>
+<text text-anchor="middle" x="334.5" y="-245.2" font-family="DejaVu Sans" font-size="11.00" fill="#516074">x@1.0.0</text>
+<text text-anchor="middle" x="334.5" y="-233.2" font-family="DejaVu Sans" font-size="11.00" fill="#516074">disconnected</text>
+</a>
+</g>
+</g>
+<!-- n9 -->
+<g id="node10" class="node">
+<title>n9</title>
+<g id="a_node10"><a xlink:title="y@1.0.0::local">
+<path fill="#f1f4f7" stroke="#8594a6" stroke-width="1.25" stroke-dasharray="5,2" d="M623,-261C623,-261 550,-261 550,-261 544,-261 538,-255 538,-249 538,-249 538,-235 538,-235 538,-229 544,-223 550,-223 550,-223 623,-223 623,-223 629,-223 635,-229 635,-235 635,-235 635,-249 635,-249 635,-255 629,-261 623,-261"/>
+<text text-anchor="middle" x="586.5" y="-245.2" font-family="DejaVu Sans" font-size="11.00" fill="#516074">y@1.0.0</text>
+<text text-anchor="middle" x="586.5" y="-233.2" font-family="DejaVu Sans" font-size="11.00" fill="#516074">disconnected</text>
+</a>
+</g>
+</g>
+</g>
+</svg>

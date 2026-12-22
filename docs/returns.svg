@@ -1,0 +1,159 @@
+<svg width="857pt" height="251pt"
+ viewBox="0.00 0.00 856.68 250.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 234.84)">
+<title>lockpaths</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-234.84 840.84,-234.84 840.84,15.84 -15.84,15.84"/>
+<text text-anchor="middle" x="242.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#334d68">2 shortest cycles of 3 links &#160;&#160;&#160;&#160;| &#160;&#160;&#160;&#160;Fractions show each link&#39;s share of shortest cycles</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<g id="a_edge1"><a xlink:title="shortest cycles 1">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M264.06,-124.13C349.18,-126.68 523.2,-127.98 668,-104 681.02,-101.84 694.72,-98.52 707.69,-94.86"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="708.59,-97.22 714.81,-92.8 707.19,-92.38 708.59,-97.22"/>
+</a>
+</g>
+<text text-anchor="middle" x="537" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n3</title>
+<g id="a_edge2"><a xlink:title="component context">
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M264.09,-111.94C306.88,-103.67 367.13,-92.04 409.58,-83.83"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="410.18,-86.29 416.77,-82.45 409.22,-81.34 410.18,-86.29"/>
+</a>
+</g>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n2</title>
+<g id="a_edge3"><a xlink:title="every cycle">
+<path fill="none" stroke="#6746ab" stroke-width="3.2" d="M742.67,-93.08C723.13,-106.01 695.26,-121.98 668,-129 448.26,-185.54 372.57,-225.77 158,-152 123.42,-140.11 91.39,-112.26 71.12,-91.66"/>
+<polygon fill="#6746ab" stroke="#6746ab" stroke-width="3.2" points="72.79,-89.76 65.98,-86.33 69.16,-93.26 72.79,-89.76"/>
+</a>
+</g>
+<text text-anchor="middle" x="461.5" y="-191" font-family="DejaVu Sans" font-size="10.00" fill="#502d91">every cycle</text>
+</g>
+<!-- n2&#45;&gt;n0 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n0</title>
+<g id="a_edge4"><a xlink:title="shortest cycles 1">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M96,-83.06C113.13,-88.91 132.71,-95.6 150.76,-101.76"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="150.23,-104.25 157.86,-104.19 151.86,-99.48 150.23,-104.25"/>
+</a>
+</g>
+<text text-anchor="middle" x="127" y="-99" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n3</title>
+<g id="a_edge5"><a xlink:title="component context">
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M96.2,-67.8C174.12,-69.13 329.02,-71.76 409.41,-73.13"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="409.71,-75.66 416.96,-73.26 409.8,-70.62 409.71,-75.66"/>
+</a>
+</g>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n2&#45;&gt;n5</title>
+<g id="a_edge6"><a xlink:title="shortest cycles 1">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M87.48,-47.91C97.52,-43.66 108.48,-39.63 119,-37 172.14,-23.69 234.47,-19.31 279.28,-18.05"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="279.47,-20.56 286.6,-17.86 279.34,-15.52 279.47,-20.56"/>
+</a>
+</g>
+<text text-anchor="middle" x="127" y="-40" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n3&#45;&gt;n6</title>
+<g id="a_edge7"><a xlink:title="component context">
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M506.36,-65.79C523.14,-64.94 542.53,-64.78 560.34,-65.29"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="560.58,-67.82 567.87,-65.55 560.76,-62.78 560.58,-67.82"/>
+</a>
+</g>
+</g>
+<!-- n5&#45;&gt;n1 -->
+<g id="edge8" class="edge">
+<title>n5&#45;&gt;n1</title>
+<g id="a_edge8"><a xlink:title="shortest cycles 1">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M394.25,-18.82C459.17,-20.6 572.55,-26.23 668,-44 681.05,-46.43 694.81,-49.89 707.84,-53.61"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="707.38,-56.1 715,-55.69 708.79,-51.26 707.38,-56.1"/>
+</a>
+</g>
+<text text-anchor="middle" x="537" y="-30" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- n6&#45;&gt;n1 -->
+<g id="edge9" class="edge">
+<title>n6&#45;&gt;n1</title>
+<g id="a_edge9"><a xlink:title="component context">
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M668.12,-74C680.73,-74 694.46,-74 707.61,-74"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="707.65,-76.52 714.85,-74 707.65,-71.48 707.65,-76.52"/>
+</a>
+</g>
+</g>
+<!-- n6&#45;&gt;n3 -->
+<g id="edge10" class="edge">
+<title>n6&#45;&gt;n3</title>
+<g id="a_edge10"><a xlink:title="component context">
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M567.87,-82.45C550.59,-83.16 531.14,-83.18 513.7,-82.53"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="513.66,-80 506.36,-82.21 513.44,-85.04 513.66,-80"/>
+</a>
+</g>
+</g>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<g id="a_node1"><a xlink:title="capture@1.0.0::local | shortest cycles 1">
+<path fill="#e7f7f2" stroke="#147d75" stroke-width="1.25" d="M252,-140C252,-140 170,-140 170,-140 164,-140 158,-134 158,-128 158,-128 158,-116 158,-116 158,-110 164,-104 170,-104 170,-104 252,-104 252,-104 258,-104 264,-110 264,-116 264,-116 264,-128 264,-128 264,-134 258,-140 252,-140"/>
+<text text-anchor="middle" x="211" y="-119.2" font-family="DejaVu Sans" font-size="11.00" fill="#0c4e48">capture@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<g id="a_node2"><a xlink:title="dispatch@1.0.0::local | shortest cycles 2">
+<path fill="#e9e4ff" stroke="#7455be" stroke-width="1.25" d="M813,-93C813,-93 727,-93 727,-93 721,-93 715,-87 715,-81 715,-81 715,-67 715,-67 715,-61 721,-55 727,-55 727,-55 813,-55 813,-55 819,-55 825,-61 825,-67 825,-67 825,-81 825,-81 825,-87 819,-93 813,-93"/>
+<text text-anchor="middle" x="770" y="-77.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">dispatch@1.0.0</text>
+<text text-anchor="middle" x="770" y="-65.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">on every cycle</text>
+</a>
+</g>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<g id="a_node3"><a xlink:title="editor@1.0.0::local | shortest cycles 2">
+<path fill="#173753" stroke="#173753" stroke-width="1.25" d="M84,-86C84,-86 12,-86 12,-86 6,-86 0,-80 0,-74 0,-74 0,-60 0,-60 0,-54 6,-48 12,-48 12,-48 84,-48 84,-48 90,-48 96,-54 96,-60 96,-60 96,-74 96,-74 96,-80 90,-86 84,-86"/>
+<text text-anchor="middle" x="48" y="-70.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">editor@1.0.0</text>
+<text text-anchor="middle" x="48" y="-58.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">cycle anchor</text>
+</a>
+</g>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<g id="a_node4"><a xlink:title="filter@1.0.0::local | shortest cycles 0">
+<path fill="#ffffff" stroke="#839aaf" stroke-width="1.25" d="M494,-92C494,-92 429,-92 429,-92 423,-92 417,-86 417,-80 417,-80 417,-68 417,-68 417,-62 423,-56 429,-56 429,-56 494,-56 494,-56 500,-56 506,-62 506,-68 506,-68 506,-80 506,-80 506,-86 500,-92 494,-92"/>
+<text text-anchor="middle" x="461.5" y="-71.2" font-family="DejaVu Sans" font-size="11.00" fill="#23445c">filter@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<g id="a_node5"><a xlink:title="preview@1.0.0::local | shortest cycles 1">
+<path fill="#e7f7f2" stroke="#147d75" stroke-width="1.25" d="M382,-36C382,-36 299,-36 299,-36 293,-36 287,-30 287,-24 287,-24 287,-12 287,-12 287,-6 293,0 299,0 299,0 382,0 382,0 388,0 394,-6 394,-12 394,-12 394,-24 394,-24 394,-30 388,-36 382,-36"/>
+<text text-anchor="middle" x="340.5" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="#0c4e48">preview@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<g id="a_node6"><a xlink:title="render@1.0.0::local | shortest cycles 0">
+<path fill="#ffffff" stroke="#839aaf" stroke-width="1.25" d="M656,-92C656,-92 580,-92 580,-92 574,-92 568,-86 568,-80 568,-80 568,-68 568,-68 568,-62 574,-56 580,-56 580,-56 656,-56 656,-56 662,-56 668,-62 668,-68 668,-68 668,-80 668,-80 668,-86 662,-92 656,-92"/>
+<text text-anchor="middle" x="618" y="-71.2" font-family="DejaVu Sans" font-size="11.00" fill="#23445c">render@1.0.0</text>
+</a>
+</g>
+</g>
+</g>
+</svg>

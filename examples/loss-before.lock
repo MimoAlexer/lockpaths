@@ -1,0 +1,48 @@
+# Synthetic media graph. A source change and a swap preserve subtree sizes.
+version = 4
+
+[[package]]
+name = "studio"
+version = "1.0.0"
+dependencies = ["capture", "export", "catalog", "draw"]
+
+[[package]]
+name = "capture"
+version = "1.0.0"
+dependencies = ["pixels", "notes", "codec"]
+
+[[package]]
+name = "export"
+version = "1.0.0"
+dependencies = ["audio"]
+
+[[package]]
+name = "catalog"
+version = "1.0.0"
+dependencies = ["index"]
+
+[[package]]
+name = "draw"
+version = "1.0.0"
+
+[[package]]
+name = "notes"
+version = "1.0.0"
+dependencies = ["capture"]
+
+[[package]]
+name = "pixels"
+version = "1.0.0"
+
+[[package]]
+name = "audio"
+version = "1.0.0"
+
+[[package]]
+name = "index"
+version = "1.0.0"
+
+[[package]]
+name = "codec"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"

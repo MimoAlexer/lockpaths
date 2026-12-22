@@ -1,0 +1,24 @@
+# Two independent local packages. The plugin needs both sources of bridge.
+version = 4
+
+[[package]]
+name = "plugin"
+version = "0.1.0"
+dependencies = [
+  "bridge 1.0.0",
+  "bridge 1.0.0 (registry+https://packages.invalid/index)",
+]
+
+[[package]]
+name = "editor"
+version = "0.2.0"
+dependencies = ["bridge 1.0.0 (registry+https://packages.invalid/index)"]
+
+[[package]]
+name = "bridge"
+version = "1.0.0"
+
+[[package]]
+name = "bridge"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"

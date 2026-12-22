@@ -1,0 +1,42 @@
+# A short route, a longer route, a cycle and two possible final edges.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["gateway"]
+
+[[package]]
+name = "gateway"
+version = "1.0.0"
+dependencies = ["fast", "bulk"]
+
+[[package]]
+name = "fast"
+version = "1.0.0"
+dependencies = ["wire"]
+
+[[package]]
+name = "bulk"
+version = "1.0.0"
+dependencies = ["adapter"]
+
+[[package]]
+name = "adapter"
+version = "1.0.0"
+dependencies = ["bulk", "wire"]
+
+[[package]]
+name = "wire"
+version = "1.0.0"
+dependencies = ["sink", "shim"]
+
+[[package]]
+name = "shim"
+version = "1.0.0"
+dependencies = ["sink"]
+
+[[package]]
+name = "sink"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"

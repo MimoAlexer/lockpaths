@@ -1,0 +1,54 @@
+# A plugin, an isolated cycle after removal, and shared dependencies.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["plugin", "keep", "shared", "util 1.0.0"]
+
+[[package]]
+name = "plugin"
+version = "1.0.0"
+dependencies = ["x", "shared", "util 2.0.0"]
+
+[[package]]
+name = "x"
+version = "1.0.0"
+dependencies = ["y"]
+
+[[package]]
+name = "y"
+version = "1.0.0"
+dependencies = ["x", "shared"]
+
+[[package]]
+name = "keep"
+version = "1.0.0"
+dependencies = ["bridge", "util 1.0.0"]
+
+[[package]]
+name = "bridge"
+version = "1.0.0"
+dependencies = ["shared"]
+
+[[package]]
+name = "shared"
+version = "1.0.0"
+dependencies = ["leaf"]
+
+[[package]]
+name = "util"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["leaf"]
+
+[[package]]
+name = "util"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["leaf"]
+
+[[package]]
+name = "leaf"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"

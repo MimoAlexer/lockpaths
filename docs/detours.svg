@@ -1,0 +1,155 @@
+<svg width="819pt" height="154pt"
+ viewBox="0.00 0.00 818.68 153.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 137.84)">
+<title>lockpaths</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-137.84 802.84,-137.84 802.84,15.84 -15.84,15.84"/>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M237.79,-70.91C250.69,-70.42 264.47,-70.35 277.24,-70.71"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="277.35,-73.24 284.63,-70.98 277.53,-68.2 277.35,-73.24"/>
+</g>
+<!-- n0&#45;&gt;n7 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n7</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M237.04,-98.03C252.29,-102.54 269.15,-106.74 285,-109 322.84,-114.4 333.29,-115.24 371,-109 385.63,-106.58 401.02,-102.24 415.12,-97.48"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="415.95,-99.86 421.93,-95.12 414.3,-95.1 415.95,-99.86"/>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n4</title>
+<g id="a_edge3"><a xlink:title="every route">
+<path fill="none" stroke="#6746ab" stroke-width="3" d="M84.02,-19C95.73,-19 108.76,-19 121.44,-19"/>
+<polygon fill="#6746ab" stroke="#6746ab" stroke-width="3" points="121.64,-21.52 128.84,-19 121.64,-16.48 121.64,-21.52"/>
+</a>
+</g>
+</g>
+<!-- n2&#45;&gt;n0 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n0</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M284.63,-87.62C272.21,-88.34 258.39,-88.63 245.1,-88.48"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="245.03,-85.96 237.79,-88.35 244.94,-91 245.03,-85.96"/>
+</g>
+<!-- n3&#45;&gt;n7 -->
+<g id="edge5" class="edge">
+<title>n3&#45;&gt;n7</title>
+<g id="a_edge5"><a xlink:title="shortest route">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M370.7,-36.1C384.45,-41.74 399.93,-48.09 414.43,-54.03"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="413.84,-56.52 421.46,-56.92 415.76,-51.85 413.84,-56.52"/>
+</a>
+</g>
+</g>
+<!-- n4&#45;&gt;n2 -->
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n2</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M230.66,-38.15C245.67,-44.51 262.46,-51.63 277.76,-58.12"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="277.06,-60.56 284.67,-61.05 279.03,-55.92 277.06,-60.56"/>
+</g>
+<!-- n4&#45;&gt;n3 -->
+<g id="edge7" class="edge">
+<title>n4&#45;&gt;n3</title>
+<g id="a_edge7"><a xlink:title="shortest route">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M240.21,-19C252.57,-19 265.63,-19 277.75,-19"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="277.97,-21.52 285.17,-19 277.97,-16.48 277.97,-21.52"/>
+</a>
+</g>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge8" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M657.18,-94.52C669.17,-91.95 682.23,-89.15 694.47,-86.52"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="695.06,-88.97 701.57,-85 694,-84.04 695.06,-88.97"/>
+</g>
+<!-- n7&#45;&gt;n5 -->
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n5</title>
+<path fill="none" stroke="#677e94" stroke-width="1.25" d="M522.1,-86.35C534.43,-88.79 547.57,-91.4 559.85,-93.84"/>
+<polygon fill="#677e94" stroke="#677e94" stroke-width="1.25" points="559.42,-96.33 566.98,-95.26 560.4,-91.38 559.42,-96.33"/>
+</g>
+<!-- n7&#45;&gt;n6 -->
+<g id="edge10" class="edge">
+<title>n7&#45;&gt;n6</title>
+<g id="a_edge10"><a xlink:title="shortest route">
+<path fill="none" stroke="#147d75" stroke-width="2.4" d="M522.1,-74.73C536.63,-74.43 552.43,-74.15 567,-74 607,-73.59 617,-73.54 657,-74 669.07,-74.14 682.08,-74.39 694.25,-74.66"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.4" points="694.45,-77.19 701.71,-74.84 694.57,-72.15 694.45,-77.19"/>
+</a>
+</g>
+</g>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<g id="a_node1"><a xlink:title="adapter@1.0.0::local">
+<path fill="#ffffff" stroke="#94a3b8" stroke-width="1.25" d="M225.5,-98C225.5,-98 143.5,-98 143.5,-98 137.5,-98 131.5,-92 131.5,-86 131.5,-86 131.5,-74 131.5,-74 131.5,-68 137.5,-62 143.5,-62 143.5,-62 225.5,-62 225.5,-62 231.5,-62 237.5,-68 237.5,-74 237.5,-74 237.5,-86 237.5,-86 237.5,-92 231.5,-98 225.5,-98"/>
+<text text-anchor="middle" x="184.5" y="-77.2" font-family="DejaVu Sans" font-size="11.00" fill="#203248">adapter@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<g id="a_node2"><a xlink:title="app@1.0.0::local">
+<path fill="#173753" stroke="#173753" stroke-width="1.25" d="M72,-38C72,-38 12,-38 12,-38 6,-38 0,-32 0,-26 0,-26 0,-12 0,-12 0,-6 6,0 12,0 12,0 72,0 72,0 78,0 84,-6 84,-12 84,-12 84,-26 84,-26 84,-32 78,-38 72,-38"/>
+<text text-anchor="middle" x="42" y="-22.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">app@1.0.0</text>
+<text text-anchor="middle" x="42" y="-10.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">root</text>
+</a>
+</g>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<g id="a_node3"><a xlink:title="bulk@1.0.0::local">
+<path fill="#ffffff" stroke="#94a3b8" stroke-width="1.25" d="M359,-97C359,-97 297,-97 297,-97 291,-97 285,-91 285,-85 285,-85 285,-73 285,-73 285,-67 291,-61 297,-61 297,-61 359,-61 359,-61 365,-61 371,-67 371,-73 371,-73 371,-85 371,-85 371,-91 365,-97 359,-97"/>
+<text text-anchor="middle" x="328" y="-76.2" font-family="DejaVu Sans" font-size="11.00" fill="#203248">bulk@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<g id="a_node4"><a xlink:title="fast@1.0.0::local">
+<path fill="#ffffff" stroke="#94a3b8" stroke-width="1.25" d="M358.5,-37C358.5,-37 297.5,-37 297.5,-37 291.5,-37 285.5,-31 285.5,-25 285.5,-25 285.5,-13 285.5,-13 285.5,-7 291.5,-1 297.5,-1 297.5,-1 358.5,-1 358.5,-1 364.5,-1 370.5,-7 370.5,-13 370.5,-13 370.5,-25 370.5,-25 370.5,-31 364.5,-37 358.5,-37"/>
+<text text-anchor="middle" x="328" y="-16.2" font-family="DejaVu Sans" font-size="11.00" fill="#203248">fast@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<g id="a_node5"><a xlink:title="gateway@1.0.0::local">
+<path fill="#e9e4ff" stroke="#7455be" stroke-width="1.25" d="M228,-38C228,-38 141,-38 141,-38 135,-38 129,-32 129,-26 129,-26 129,-12 129,-12 129,-6 135,0 141,0 141,0 228,0 228,0 234,0 240,-6 240,-12 240,-12 240,-26 240,-26 240,-32 234,-38 228,-38"/>
+<text text-anchor="middle" x="184.5" y="-22.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">gateway@1.0.0</text>
+<text text-anchor="middle" x="184.5" y="-10.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">on every route</text>
+</a>
+</g>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<g id="a_node6"><a xlink:title="shim@1.0.0::local">
+<path fill="#ffffff" stroke="#94a3b8" stroke-width="1.25" d="M645,-122C645,-122 579,-122 579,-122 573,-122 567,-116 567,-110 567,-110 567,-98 567,-98 567,-92 573,-86 579,-86 579,-86 645,-86 645,-86 651,-86 657,-92 657,-98 657,-98 657,-110 657,-110 657,-116 651,-122 645,-122"/>
+<text text-anchor="middle" x="612" y="-101.2" font-family="DejaVu Sans" font-size="11.00" fill="#203248">shim@1.0.0</text>
+</a>
+</g>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<g id="a_node7"><a xlink:title="sink@1.0.0::registry+https://packages.invalid/index">
+<path fill="#176d70" stroke="#176d70" stroke-width="1.25" d="M775,-95C775,-95 714,-95 714,-95 708,-95 702,-89 702,-83 702,-83 702,-69 702,-69 702,-63 708,-57 714,-57 714,-57 775,-57 775,-57 781,-57 787,-63 787,-69 787,-69 787,-83 787,-83 787,-89 781,-95 775,-95"/>
+<text text-anchor="middle" x="744.5" y="-79.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">sink@1.0.0</text>
+<text text-anchor="middle" x="744.5" y="-67.2" font-family="DejaVu Sans" font-size="11.00" fill="#ffffff">target</text>
+</a>
+</g>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<g id="a_node8"><a xlink:title="wire@1.0.0::local">
+<path fill="#e9e4ff" stroke="#7455be" stroke-width="1.25" d="M510,-95C510,-95 428,-95 428,-95 422,-95 416,-89 416,-83 416,-83 416,-69 416,-69 416,-63 422,-57 428,-57 428,-57 510,-57 510,-57 516,-57 522,-63 522,-69 522,-69 522,-83 522,-83 522,-89 516,-95 510,-95"/>
+<text text-anchor="middle" x="469" y="-79.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">wire@1.0.0</text>
+<text text-anchor="middle" x="469" y="-67.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">on every route</text>
+</a>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+# A temporary preview build drops export and tries an extra codec via probe.
+version = 4
+
+[[package]]
+name = "app"
+version = "0.4.0"
+dependencies = ["capture", "preview"]
+
+[[package]]
+name = "capture"
+version = "0.8.0"
+dependencies = ["codec 2.0.0"]
+
+[[package]]
+name = "preview"
+version = "0.2.0"
+dependencies = ["codec 2.0.0", "probe"]
+
+[[package]]
+name = "probe"
+version = "0.1.0"
+dependencies = ["codec 3.0.0-beta.1"]
+
+[[package]]
+name = "codec"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+dependencies = ["bits"]
+
+[[package]]
+name = "codec"
+version = "3.0.0-beta.1"
+source = "registry+https://packages.invalid/index"
+dependencies = ["bits"]
+
+[[package]]
+name = "bits"
+version = "0.1.0"
+source = "registry+https://packages.invalid/index"

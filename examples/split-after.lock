@@ -1,0 +1,37 @@
+# The spell package moved to exporter, old-map is gone and mapper is new.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["view"]
+
+[[package]]
+name = "exporter"
+version = "1.0.0"
+dependencies = ["codec 1.0.0", "spell"]
+
+[[package]]
+name = "view"
+version = "1.0.0"
+dependencies = ["codec 2.0.0", "mapper"]
+
+[[package]]
+name = "codec"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "codec"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "spell"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "mapper"
+version = "0.3.0"
+source = "registry+https://packages.invalid/index"

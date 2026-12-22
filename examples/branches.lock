@@ -1,0 +1,45 @@
+# The tools branch reaches both versions by a longer route through shim.
+version = 4
+
+[[package]]
+name = "app"
+version = "1.0.0"
+dependencies = ["alpha", "beta", "tools"]
+
+[[package]]
+name = "alpha"
+version = "1.0.0"
+dependencies = [
+  "codec 1.0.0 (registry+https://packages.invalid/index)",
+  "codec 1.0.0 (git+https://code.invalid/codec?branch=trial)",
+]
+
+[[package]]
+name = "beta"
+version = "1.0.0"
+dependencies = ["codec 2.0.0"]
+
+[[package]]
+name = "tools"
+version = "1.0.0"
+dependencies = ["shim"]
+
+[[package]]
+name = "shim"
+version = "1.0.0"
+dependencies = ["codec 1.0.0 (registry+https://packages.invalid/index)", "codec 2.0.0"]
+
+[[package]]
+name = "codec"
+version = "1.0.0"
+source = "registry+https://packages.invalid/index"
+
+[[package]]
+name = "codec"
+version = "1.0.0"
+source = "git+https://code.invalid/codec?branch=trial#3333333333333333333333333333333333333333"
+
+[[package]]
+name = "codec"
+version = "2.0.0"
+source = "registry+https://packages.invalid/index"

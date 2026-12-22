@@ -1,0 +1,108 @@
+<svg width="852pt" height="275pt"
+ viewBox="0.00 0.00 851.68 274.92" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 259.08)">
+<title>lockpaths</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-259.08 835.84,-259.08 835.84,15.84 -15.84,15.84"/>
+<text text-anchor="middle" x="197.5" y="-230.44" font-family="DejaVu Sans" font-size="11.00" fill="#334d68">Dependencies first &#160;&#160;&#160;&#160;| &#160;&#160;&#160;&#160;2 longest chains &#160;&#160;&#160;&#160;| &#160;&#160;&#160;&#160;4 groups per chain</text>
+<!-- g2&#45;&gt;g1 -->
+<g id="edge1" class="edge">
+<title>g2&#45;&gt;g1</title>
+<path fill="none" stroke="#889eb2" stroke-width="1.25" stroke-dasharray="5,2" d="M140.36,-200.39C239.32,-215.98 457.41,-241.78 635,-202 660.51,-196.28 687.04,-184.74 708.85,-173.53"/>
+<polygon fill="#889eb2" stroke="#889eb2" stroke-width="1.25" points="710.25,-175.63 715.46,-170.06 707.91,-171.17 710.25,-175.63"/>
+</g>
+<!-- g2&#45;&gt;g5 -->
+<g id="edge2" class="edge">
+<title>g2&#45;&gt;g5</title>
+<path fill="none" stroke="#6746ab" stroke-width="3" d="M140.15,-184.02C176.57,-179.23 225.82,-172.76 268.57,-167.14"/>
+<polygon fill="#6746ab" stroke="#6746ab" stroke-width="3" points="269.11,-169.62 275.92,-166.18 268.45,-164.62 269.11,-169.62"/>
+<text text-anchor="middle" x="224" y="-190" font-family="DejaVu Sans" font-size="10.00" fill="#502d91">every chain</text>
+<text text-anchor="middle" x="224" y="-179" font-family="DejaVu Sans" font-size="10.00" fill="#502d91">2 links</text>
+</g>
+<!-- g3&#45;&gt;g1 -->
+<g id="edge3" class="edge">
+<title>g3&#45;&gt;g1</title>
+<path fill="none" stroke="#147d75" stroke-width="2.3" d="M635.13,-158.95C652.17,-157 671.28,-154.83 689.24,-152.78"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.3" points="689.99,-155.23 696.86,-151.91 689.42,-150.22 689.99,-155.23"/>
+<text text-anchor="middle" x="666" y="-159" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- g4&#45;&gt;g1 -->
+<g id="edge4" class="edge">
+<title>g4&#45;&gt;g1</title>
+<path fill="none" stroke="#147d75" stroke-width="2.3" d="M635.13,-107.35C652.32,-112.64 671.62,-118.58 689.72,-124.15"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.3" points="689.24,-126.63 696.86,-126.34 690.72,-121.82 689.24,-126.63"/>
+<text text-anchor="middle" x="666" y="-121" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- g5&#45;&gt;g3 -->
+<g id="edge5" class="edge">
+<title>g5&#45;&gt;g3</title>
+<path fill="none" stroke="#147d75" stroke-width="2.3" d="M448.14,-158.92C471.93,-160.02 497.29,-161.19 519.35,-162.21"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.3" points="519.39,-164.73 526.7,-162.54 519.63,-159.7 519.39,-164.73"/>
+<text text-anchor="middle" x="487.5" y="-175" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+<text text-anchor="middle" x="487.5" y="-164" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">2 links</text>
+</g>
+<!-- g5&#45;&gt;g4 -->
+<g id="edge6" class="edge">
+<title>g5&#45;&gt;g4</title>
+<path fill="none" stroke="#147d75" stroke-width="2.3" d="M448.14,-129.89C472.03,-122.84 497.51,-115.33 519.64,-108.8"/>
+<polygon fill="#147d75" stroke="#147d75" stroke-width="2.3" points="520.51,-111.17 526.7,-106.72 519.08,-106.34 520.51,-111.17"/>
+<text text-anchor="middle" x="487.5" y="-126" font-family="DejaVu Sans" font-size="10.00" fill="#00635c">1/2</text>
+</g>
+<!-- g6&#45;&gt;g1 -->
+<g id="edge7" class="edge">
+<title>g6&#45;&gt;g1</title>
+<path fill="none" stroke="#889eb2" stroke-width="1.25" stroke-dasharray="5,2" d="M172.08,-17.89C282.4,-6.8 479.12,1.54 635,-54 670.58,-66.68 704.52,-93.46 727.62,-114.7"/>
+<polygon fill="#889eb2" stroke="#889eb2" stroke-width="1.25" points="725.98,-116.62 732.96,-119.69 729.42,-112.94 725.98,-116.62"/>
+</g>
+<!-- g1 -->
+<g id="node1" class="node">
+<title>g1</title>
+<path fill="#ede6ff" stroke="#6746ab" stroke-width="1.25" d="M808,-170C808,-170 709,-170 709,-170 703,-170 697,-164 697,-158 697,-158 697,-132 697,-132 697,-126 703,-120 709,-120 709,-120 808,-120 808,-120 814,-120 820,-126 820,-132 820,-132 820,-158 820,-158 820,-164 814,-170 808,-170"/>
+<text text-anchor="middle" x="758.5" y="-154.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">#1 &#160;&#160;/ &#160;&#160;Layer 4</text>
+<text text-anchor="middle" x="758.5" y="-142.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">album@1.0.0</text>
+<text text-anchor="middle" x="758.5" y="-130.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">root / every chain</text>
+</g>
+<!-- g2 -->
+<g id="node2" class="node">
+<title>g2</title>
+<path fill="#ede6ff" stroke="#6746ab" stroke-width="1.25" d="M128,-216C128,-216 44,-216 44,-216 38,-216 32,-210 32,-204 32,-204 32,-178 32,-178 32,-172 38,-166 44,-166 44,-166 128,-166 128,-166 134,-166 140,-172 140,-178 140,-178 140,-204 140,-204 140,-210 134,-216 128,-216"/>
+<text text-anchor="middle" x="86" y="-200.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">#2 &#160;&#160;/ &#160;&#160;Layer 1</text>
+<text text-anchor="middle" x="86" y="-188.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">bytes@1.0.0</text>
+<text text-anchor="middle" x="86" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">every chain</text>
+</g>
+<!-- g3 -->
+<g id="node3" class="node">
+<title>g3</title>
+<path fill="#daf4ed" stroke="#167363" stroke-width="1.25" d="M623,-190C623,-190 539,-190 539,-190 533,-190 527,-184 527,-178 527,-178 527,-152 527,-152 527,-146 533,-140 539,-140 539,-140 623,-140 623,-140 629,-140 635,-146 635,-152 635,-152 635,-178 635,-178 635,-184 629,-190 623,-190"/>
+<text text-anchor="middle" x="581" y="-174.2" font-family="DejaVu Sans" font-size="11.00" fill="#0a554b">#3 &#160;&#160;/ &#160;&#160;Layer 3</text>
+<text text-anchor="middle" x="581" y="-162.2" font-family="DejaVu Sans" font-size="11.00" fill="#0a554b">capture@1.0.0</text>
+<text text-anchor="middle" x="581" y="-150.2" font-family="DejaVu Sans" font-size="11.00" fill="#0a554b">1/2 chains</text>
+</g>
+<!-- g4 -->
+<g id="node4" class="node">
+<title>g4</title>
+<path fill="#daf4ed" stroke="#167363" stroke-width="1.25" d="M623,-116C623,-116 539,-116 539,-116 533,-116 527,-110 527,-104 527,-104 527,-78 527,-78 527,-72 533,-66 539,-66 539,-66 623,-66 623,-66 629,-66 635,-72 635,-78 635,-78 635,-104 635,-104 635,-110 629,-116 623,-116"/>
+<text text-anchor="middle" x="581" y="-100.2" font-family="DejaVu Sans" font-size="11.00" fill="#0a554b">#4 &#160;&#160;/ &#160;&#160;Layer 3</text>
+<text text-anchor="middle" x="581" y="-88.2" font-family="DejaVu Sans" font-size="11.00" fill="#0a554b">export@1.0.0</text>
+<text text-anchor="middle" x="581" y="-76.2" font-family="DejaVu Sans" font-size="11.00" fill="#0a554b">1/2 chains</text>
+</g>
+<!-- g5 -->
+<g id="node5" class="node">
+<title>g5</title>
+<path fill="#ede6ff" stroke="#6746ab" stroke-width="1.25" d="M432,-186C432,-186 292,-186 292,-186 286,-186 280,-180 280,-174 280,-174 280,-136 280,-136 280,-130 286,-124 292,-124 292,-124 432,-124 432,-124 438,-124 444,-130 444,-136 444,-136 444,-174 444,-174 444,-180 438,-186 432,-186"/>
+<path fill="none" stroke="#6746ab" stroke-width="1.25" d="M436,-190C436,-190 288,-190 288,-190 282,-190 276,-184 276,-178 276,-178 276,-132 276,-132 276,-126 282,-120 288,-120 288,-120 436,-120 436,-120 442,-120 448,-126 448,-132 448,-132 448,-178 448,-178 448,-184 442,-190 436,-190"/>
+<text text-anchor="middle" x="362" y="-170.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">#5 &#160;&#160;/ &#160;&#160;Layer 2 &#160;&#160;/ &#160;&#160;Cycle</text>
+<text text-anchor="middle" x="362" y="-158.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">lexer@1.0.0</text>
+<text text-anchor="middle" x="362" y="-146.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">parser@1.0.0</text>
+<text text-anchor="middle" x="362" y="-134.2" font-family="DejaVu Sans" font-size="11.00" fill="#39246c">every chain</text>
+</g>
+<!-- g6 -->
+<g id="node6" class="node">
+<title>g6</title>
+<path fill="#f2f5f8" stroke="#94a3b8" stroke-width="1.25" d="M156,-54C156,-54 16,-54 16,-54 10,-54 4,-48 4,-42 4,-42 4,-16 4,-16 4,-10 10,-4 16,-4 16,-4 156,-4 156,-4 162,-4 168,-10 168,-16 168,-16 168,-42 168,-42 168,-48 162,-54 156,-54"/>
+<path fill="none" stroke="#94a3b8" stroke-width="1.25" d="M160,-58C160,-58 12,-58 12,-58 6,-58 0,-52 0,-46 0,-46 0,-12 0,-12 0,-6 6,0 12,0 12,0 160,0 160,0 166,0 172,-6 172,-12 172,-12 172,-46 172,-46 172,-52 166,-58 160,-58"/>
+<text text-anchor="middle" x="86" y="-38.2" font-family="DejaVu Sans" font-size="11.00" fill="#384f66">#6 &#160;&#160;/ &#160;&#160;Layer 1 &#160;&#160;/ &#160;&#160;Cycle</text>
+<text text-anchor="middle" x="86" y="-26.2" font-family="DejaVu Sans" font-size="11.00" fill="#384f66">theme@1.0.0</text>
+<text text-anchor="middle" x="86" y="-14.2" font-family="DejaVu Sans" font-size="11.00" fill="#384f66">context / slack 2</text>
+</g>
+</g>
+</svg>
